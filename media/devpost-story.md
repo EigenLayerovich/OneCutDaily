@@ -38,7 +38,9 @@ It is built for Reddit, not just hosted on it:
 
 $$A = \frac{1}{2}\sum_{i} \left(x_i\,y_{i+1} - x_{i+1}\,y_i\right)$$
 
-Holes are wound the opposite way, so they subtract on their own. Concave shapes, holes and separate islands all split exactly. Your share is $p = 100 \cdot A_{\text{left}} / A_{\text{total}}$ and your error is $|p - 50|$ (or the distance to ⅓ on third days).
+Holes are wound the opposite way, so they subtract on their own. Concave shapes, holes and separate islands all split exactly. Your score is how far your piece is from the goal (50%, or 33.3% on ⅓ days):
+
+$$\text{error} = \left|\, 100 \cdot \frac{A_{\text{left}}}{A_{\text{total}}} - 50 \,\right|$$
 
 - **The server decides the score.** The client only sends the line; the server re-measures it. Each player gets one saved cut per puzzle (`HSETNX`).
 - **Cheap at any scale.** The crowd overlay uses a 400-slot rolling sample, the histogram is a set of counters, and the top-cuts board is a sorted set.
