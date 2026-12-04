@@ -8,7 +8,7 @@
     "build": "vite build",
     "deploy": "npm run test:types && npm run lint && devvit upload",
     "dev": "devvit playtest",
-    "lint": "eslint 'src/**/*.{ts,tsx}' --ignore-pattern '**/*.test.ts'",
+    "lint": "eslint \"src/**/*.{ts,tsx}\" --ignore-pattern \"**/*.test.ts\"",
     "login": "devvit login",
     "prettier": "prettier --write .",
     "test:types": "tsc --build",
