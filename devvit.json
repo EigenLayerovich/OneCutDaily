@@ -1,6 +1,6 @@
 {
   "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
-  "name": "one-cut-daily",
+  "name": "one-cut-puzzle",
   "post": {
     "dir": "dist/client",
     "entrypoints": {
