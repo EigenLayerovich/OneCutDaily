@@ -59,7 +59,7 @@ Checks: `npm run test:types`, `npm run lint`, `npm run test:unit`, `npm run buil
 
 ## Put it on Reddit
 
-1. Make a Reddit account for testing if you want, and a small private subreddit (for example `r/onecut_dev`). You must be a moderator of it.
+1. Create a small **public** subreddit to test in (for example `r/onecut_dev`). You must be a moderator of it. The hackathon requires the test post to be in a public subreddit.
 2. `npm run login`. This opens the browser for Reddit auth.
 3. The app name in `devvit.json` (`one-cut-daily`) must be globally unique. If upload says it's taken, change it (3-20 lowercase chars).
 4. `npx devvit playtest r/onecut_dev`. This installs a live dev build. Installing creates today's post automatically. Mods also get a subreddit menu item, "One Cut: post today's puzzle".
